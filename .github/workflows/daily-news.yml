@@ -1,0 +1,41 @@
+name: 每日自动更新要闻
+
+on:
+  schedule:
+    # 每天 UTC 23:30 = 北京时间次日 07:30
+    - cron: '30 23 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 配置 Python 3
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 抓取并更新 AI 与金融要闻
+        env:
+          # 可选：在仓库 Settings -> Secrets and variables -> Actions 中添加 GEMINI_API_KEY
+          # 配置后将自动生成精炼中文标题与摘要；未配置时自动降级为清洗后的 RSS 条目
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 scripts/update_daily_news.py
+
+      - name: 若有更新则自动提交推送
+        run: |
+          if git diff --quiet data/news.json data/news.js; then
+            echo "要闻内容无变化，跳过提交。"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/news.json data/news.js
+          git commit -m "chore: 自动更新每日要闻"
+          git push

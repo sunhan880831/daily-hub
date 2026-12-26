@@ -1,0 +1,19 @@
+{
+  "name": "日课 · 极简日常",
+  "short_name": "日课",
+  "description": "清透浅白个人每日首页：今日/明日清单、AI 与金融要闻、每日名著精读与搜书、每日 10 词打卡、重要记事",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F2F5FA",
+  "theme_color": "#EFF4FB",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
