@@ -1427,7 +1427,8 @@ button {
   transition: background-color 0.12s ease, color 0.12s ease;
 }
 
-.vocab-speak-btn:active {
+.vocab-speak-btn:active,
+.vocab-speak-btn.is-speaking {
   background: #FEF3C7;
   color: #B45309;
 }

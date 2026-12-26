@@ -213,6 +213,8 @@
   var isSyncing = false;
   var lastSyncError = '';
   var lastAutoSyncAt = 0;
+  var vocabAudio = null;
+  var activeSpeakBtn = null;
 
   /* DOM 快捷引用 */
   function $(id) {
@@ -1361,19 +1363,101 @@
     return ' is-core';
   }
 
-  function speakEnglishWord(word) {
+  function clearActiveSpeakState() {
+    if (activeSpeakBtn) {
+      activeSpeakBtn.classList.remove('is-speaking');
+      activeSpeakBtn = null;
+    }
+  }
+
+  function setActiveSpeakBtn(btnEl) {
+    clearActiveSpeakState();
+    if (btnEl) {
+      activeSpeakBtn = btnEl;
+      activeSpeakBtn.classList.add('is-speaking');
+    }
+  }
+
+  function pickEnglishVoice() {
+    if (!('speechSynthesis' in window) || typeof window.speechSynthesis.getVoices !== 'function') {
+      return null;
+    }
+    var voices = window.speechSynthesis.getVoices() || [];
+    var usVoice = voices.find(function (v) { return /^en[-_]US/i.test(String(v.lang || '')); });
+    if (usVoice) return usVoice;
+    return voices.find(function (v) { return /^en\b/i.test(String(v.lang || '')); }) || null;
+  }
+
+  function speakWithSystemTTS(cleanWord, btnEl) {
     if (!('speechSynthesis' in window) || typeof window.SpeechSynthesisUtterance !== 'function') {
-      showToast('当前浏览器暂不支持语音朗读');
+      clearActiveSpeakState();
+      showToast('当前离线或设备不支持发音');
       return;
     }
+    function doSpeak() {
+      try {
+        var utter = new window.SpeechSynthesisUtterance(cleanWord);
+        utter.lang = 'en-US';
+        utter.rate = 0.9;
+        var matchedVoice = pickEnglishVoice();
+        if (matchedVoice) utter.voice = matchedVoice;
+        utter.onend = clearActiveSpeakState;
+        utter.onerror = clearActiveSpeakState;
+        setActiveSpeakBtn(btnEl);
+        window.speechSynthesis.speak(utter);
+      } catch (e) {
+        clearActiveSpeakState();
+        showToast('发音播放失败，请稍后重试');
+      }
+    }
     try {
-      window.speechSynthesis.cancel();
-      var utter = new window.SpeechSynthesisUtterance(String(word || ''));
-      utter.lang = 'en-US';
-      utter.rate = 0.9;
-      window.speechSynthesis.speak(utter);
+      /* 仅在正在播报或排队时取消，并延迟 40ms 再朗读，避免 WebKit/Chrome 误吞下一句 */
+      if (window.speechSynthesis.speaking || window.speechSynthesis.pending) {
+        window.speechSynthesis.cancel();
+        setTimeout(doSpeak, 40);
+      } else {
+        doSpeak();
+      }
     } catch (e) {
-      showToast('发音播放失败，请稍后重试');
+      doSpeak();
+    }
+  }
+
+  function speakEnglishWord(word, btnEl) {
+    var cleanWord = String(word || '').trim();
+    if (!cleanWord) return;
+
+    if (typeof window.Audio !== 'function') {
+      speakWithSystemTTS(cleanWord, btnEl);
+      return;
+    }
+
+    var fallbackTriggered = false;
+    function fallback() {
+      if (fallbackTriggered) return;
+      fallbackTriggered = true;
+      speakWithSystemTTS(cleanWord, btnEl);
+    }
+
+    try {
+      if (!vocabAudio) {
+        vocabAudio = new window.Audio();
+        vocabAudio.preload = 'none';
+      } else {
+        vocabAudio.pause();
+      }
+
+      setActiveSpeakBtn(btnEl);
+      vocabAudio.onended = clearActiveSpeakState;
+      vocabAudio.onerror = fallback;
+      /* 在点击事件内同步设置并 play()，确保符合 Safari 与安卓浏览器用户手势播放策略 */
+      vocabAudio.src = 'https://dict.youdao.com/dictvoice?audio=' + encodeURIComponent(cleanWord) + '&type=2';
+      var playPromise = vocabAudio.play();
+      if (playPromise && typeof playPromise.catch === 'function') {
+        playPromise.catch(fallback);
+      }
+    } catch (e) {
+      fallback();
     }
   }
 
@@ -1500,7 +1584,7 @@
 
       var action = btn.getAttribute('data-vocab-action');
       if (action === 'speak') {
-        speakEnglishWord(wordObj.word);
+        speakEnglishWord(wordObj.word, btn);
       } else if (action === 'expand') {
         expandedWordId = expandedWordId === wordId ? null : wordId;
         renderVocab();
