@@ -48,15 +48,13 @@
 
 ---
 
-## 四、开启每日自动抓新闻（电脑关机也会天天更新）
+## 四、开启每日自动抓新闻（国内直连中文源 + 离线秒开缓存）
 
-上传好 `.github/workflows/daily-news.yml` 后，GitHub 会在**每天北京时间 07:30** 自动抓取最新 AI 与金融要闻并推送到网页（也可以在仓库的 **`Actions`** 页面随时点 **`Run workflow`** 手动触发一次）。
+上传好 `.github/workflows/daily-news.yml` 后，GitHub 会在**每天北京时间 07:30** 自动从国内无 VPN 可直连的简体中文源抓取最新 **4 条 AI 前沿 + 4 条金融财经** 要闻并推送到网页（也可在 **`Actions`** 页面随时点 **`Run workflow`** 手动触发一次）。
 
-- **默认免配置模式**：不填任何 API Key 也能自动更新（展示清洗后的公开 RSS 资讯）。
-- **推荐中文精炼模式（可选免费）**：
-  1. 在 Google AI Studio 免费申请一个 `GEMINI_API_KEY`；
-  2. 打开 GitHub 仓库的 **`Settings` → `Secrets and variables` → `Actions` → `New repository secret`**；
-  3. Name 填 `GEMINI_API_KEY`，Secret 粘贴密钥保存。之后每天早上都会自动提炼成精炼的中文标题与 1～2 句摘要。
+- **纯中文免配置模式**：默认已接入量子位、IT之家（AI 过滤）、爱范儿（AI 过滤）、钛媒体（AI 过滤）、华尔街见闻、中新网财经、界面新闻（全部 HTTPS 且国内直连），不填任何 API Key 每天也会自动更新纯简体中文要闻与国内可直连原文链接。
+- **可选 AI 精炼模式（免费）**：如想让大模型进一步把每条浓缩成超短要点，可在仓库 **`Settings` → `Secrets and variables` → `Actions`** 中添加免费申请的 `GEMINI_API_KEY`。
+- **离线秒开缓存（PWA Service Worker）**：手机打开过一次并下拉刷新后，即使断网或国内网络暂时波动，点桌面图标也能瞬间秒开不白屏；搜书接口带 6 秒超时保护，避免国内无 VPN 时卡顿。
 
 ---
 
@@ -71,4 +69,4 @@
 - `data/news.json` / `data/news.js`：首页 AI 与金融要闻数据
 - `scripts/update_daily_news.py`：每日自动更新要闻脚本（零第三方依赖）
 - `.github/workflows/daily-news.yml`：GitHub Actions 定时任务
-- `manifest.json` / `icon.svg`：手机主屏幕图标与全屏配置
+- `manifest.json` / `icon.svg` / `sw.js`：手机主屏幕图标、全屏与离线秒开缓存配置

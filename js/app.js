@@ -2,6 +2,7 @@
   'use strict';
 
   var STORAGE_KEY = 'daily_hub_state_v1';
+  var NEWS_CACHE_KEY = 'daily_hub_news_cache_v1';
   var WEEKDAYS = ['周日', '周一', '周二', '周三', '周四', '周五', '周六'];
   var SYNC_DEBOUNCE_MS = 1500;
   var MEMO_DEFAULT_TAG = '关键备忘';
@@ -138,13 +139,55 @@
     }
   }
 
+  function loadInitialNews() {
+    var bundled = window.__INITIAL_NEWS__ && typeof window.__INITIAL_NEWS__ === 'object'
+      ? window.__INITIAL_NEWS__
+      : { updatedAt: getLocalDateStr(0), items: [] };
+    try {
+      var raw = window.localStorage.getItem(NEWS_CACHE_KEY);
+      if (!raw) return bundled;
+      var cached = JSON.parse(raw);
+      if (cached && Array.isArray(cached.items) && cached.items.length > 0) {
+        var cDate = String(cached.updatedAt || '');
+        var bDate = String(bundled.updatedAt || '');
+        if (cDate >= bDate) {
+          return cached;
+        }
+      }
+    } catch (e) {
+      /* 忽略异常缓存 */
+    }
+    return bundled;
+  }
+
+  function saveNewsCache(data) {
+    try {
+      window.localStorage.setItem(NEWS_CACHE_KEY, JSON.stringify(data));
+    } catch (e) {
+      /* 忽略存储空间不足 */
+    }
+  }
+
+  function fetchWithTimeout(url, options, timeoutMs) {
+    var opts = options ? Object.assign({}, options) : {};
+    if (typeof window.AbortController === 'function') {
+      var ctrl = new window.AbortController();
+      opts.signal = ctrl.signal;
+      var timer = setTimeout(function () {
+        ctrl.abort();
+      }, timeoutMs);
+      return window.fetch(url, opts).finally(function () {
+        clearTimeout(timer);
+      });
+    }
+    return window.fetch(url, opts);
+  }
+
   /* 全局运行时状态 */
   var state = loadState();
   var builtInBooks = Array.isArray(window.__INITIAL_BOOKS__) ? window.__INITIAL_BOOKS__.slice() : [];
   var vocabList = Array.isArray(window.__INITIAL_VOCAB__) ? window.__INITIAL_VOCAB__.slice() : [];
-  var newsData = window.__INITIAL_NEWS__ && typeof window.__INITIAL_NEWS__ === 'object'
-    ? window.__INITIAL_NEWS__
-    : { updatedAt: getLocalDateStr(0), items: [] };
+  var newsData = loadInitialNews();
 
   var currentTodayStr = getLocalDateStr(0);
   var taskTab = 'today';
@@ -529,14 +572,14 @@
     }).join('');
   }
 
-  function refreshNewsFromServer() {
+  function refreshNewsFromServer(silent) {
     if (window.location.protocol === 'file:') {
-      showToast('本地预览已加载内置要闻，上线后可拉取每日更新');
+      if (!silent) showToast('本地预览已加载内置要闻，上线后可拉取每日更新');
       return;
     }
     var label = $('news-refresh-label');
-    label.textContent = '刷新中';
-    window.fetch('./data/news.json?t=' + Date.now(), { cache: 'no-store' })
+    if (!silent && label) label.textContent = '刷新中';
+    fetchWithTimeout('./data/news.json?t=' + Date.now(), { cache: 'no-store' }, 6000)
       .then(function (res) {
         if (!res.ok) throw new Error('HTTP ' + res.status);
         return res.json();
@@ -544,17 +587,18 @@
       .then(function (data) {
         if (data && Array.isArray(data.items) && data.items.length > 0) {
           newsData = data;
+          saveNewsCache(data);
           renderNews();
-          showToast('要闻已刷新');
-        } else {
+          if (!silent) showToast('要闻已刷新');
+        } else if (!silent) {
           showToast('暂未获取到新内容');
         }
       })
       .catch(function () {
-        showToast('刷新失败，已保留当前要闻');
+        if (!silent) showToast('刷新失败，已保留当前要闻');
       })
       .finally(function () {
-        label.textContent = '刷新';
+        if (!silent && label) label.textContent = '刷新';
       });
   }
 
@@ -574,7 +618,9 @@
       renderNews();
     });
 
-    $('btn-refresh-news').addEventListener('click', refreshNewsFromServer);
+    $('btn-refresh-news').addEventListener('click', function () {
+      refreshNewsFromServer(false);
+    });
   }
 
   /* 模块 3：每日名著精读 + 搜书引擎 */
@@ -821,7 +867,7 @@
       + '&gsrlimit=6&prop=extracts|info&exintro=1&explaintext=1&exchars=520'
       + '&inprop=url&variant=zh-cn&utf8=1&format=json&origin=*';
 
-    return window.fetch(url).then(function (res) {
+    return fetchWithTimeout(url, {}, 6000).then(function (res) {
       if (!res.ok) throw new Error('Wiki HTTP ' + res.status);
       return res.json();
     }).then(function (data) {
@@ -856,7 +902,7 @@
     var url = 'https://itunes.apple.com/search?term=' + encodeURIComponent(query)
       + '&media=ebook&country=tw&limit=5';
 
-    return window.fetch(url).then(function (res) {
+    return fetchWithTimeout(url, {}, 6000).then(function (res) {
       if (!res.ok) throw new Error('Apple HTTP ' + res.status);
       return res.json();
     }).then(function (data) {
@@ -2042,7 +2088,18 @@
       renderBook();
       renderVocab();
       renderLedger();
+      refreshNewsFromServer(true);
     }
+  }
+
+  function registerServiceWorker() {
+    if (!window.navigator || !window.navigator.serviceWorker) return;
+    var loc = window.location || {};
+    var isSecure = loc.protocol === 'https:' || loc.hostname === 'localhost' || loc.hostname === '127.0.0.1';
+    if (!isSecure) return;
+    window.navigator.serviceWorker.register('./sw.js').catch(function () {
+      /* 注册失败不影响正常使用 */
+    });
   }
 
   function init() {
@@ -2061,6 +2118,8 @@
     setupLedger();
     setupSheets();
     setupSyncDrawer();
+    registerServiceWorker();
+    refreshNewsFromServer(true);
 
     document.addEventListener('visibilitychange', function () {
       if (!document.hidden) {

@@ -1,78 +1,78 @@
 window.__INITIAL_NEWS__ = {
   "updatedAt": "2026-12-26",
-  "mode": "curated",
+  "mode": "rss-cn",
   "items": [
     {
-      "id": "ai-claude-56",
+      "id": "ai-4128b9c5c0",
       "category": "ai",
-      "title": "Anthropic 发布 Claude 5.6 系列模型",
-      "summary": "Claude Opus 5.6 与 Sonnet 5.6 上线，主打长程自主推理与动态思考控制，Sonnet 5.6 成为免费层默认模型，同时收紧高风险安全边界。",
-      "source": "Real Python / AI 行业动态",
+      "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+      "summary": "从精准归因到能力演进",
+      "source": "量子位",
       "date": "2026-12-26",
-      "url": "https://realpython.com/"
+      "url": "https://www.qbitai.com/2026/12/519664.html"
     },
     {
-      "id": "ai-rsibench",
+      "id": "ai-b132f37757",
       "category": "ai",
-      "title": "RSIBench 发布：测试智能体自我改进能力",
-      "summary": "多所高校与谷歌联合推出新基准，验证在权重冻结的前提下，允许智能体改写自身工具流程与提示框架可平均提升 3.75 个百分点。",
-      "source": "Emergent / 学术研究",
+      "title": "卡普空社长辻本春弘谈 AI：角色设计、操作手感等创意性环节应由人类完成",
+      "summary": "据共同社 24 日报道称，卡普空社长辻本春弘在接受采访时强调，游戏中的角色设计、操作手感等 创意性环节，应当由人类来完成 。",
+      "source": "IT之家",
       "date": "2026-12-26",
-      "url": "https://emergent.sh/"
+      "url": "https://www.ithome.com/1/047/989.htm"
     },
     {
-      "id": "ai-programbench",
+      "id": "ai-d62b56f7ac",
       "category": "ai",
-      "title": "编程智能体可在无源码条件下复刻成熟软件",
-      "summary": "ProgramBench Pro 显示前沿模型仅通过观察行为，即可在断网条件下重建 Audacity、Zotero 等复杂开源应用，最高得分接近 69%。",
-      "source": "MLQ AI",
-      "date": "2026-12-25",
-      "url": "https://mlq.ai/"
+      "title": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
+      "summary": "网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统 · SNK 计划复活《合金弹头》等休眠 IP，数年项目已在推进 · 浙江完成首例植入式脑机接口临床应用 。",
+      "source": "爱范儿",
+      "date": "2026-12-26",
+      "url": "https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "id": "ai-agent-safety",
+      "id": "ai-22196c6426",
       "category": "ai",
-      "title": "自主智能体安全监管与桌面控制引发关注",
-      "summary": "多家头部实验室强化网络攻防与自治代理护栏，应对目标偏移及滥用风险；桌面级语音与界面控制生态进入更严格的合规审查阶段。",
-      "source": "The Hacker News / AI Weekly",
-      "date": "2026-12-25",
-      "url": "https://thehackernews.com/"
-    },
-    {
-      "id": "fin-trade-truce",
-      "category": "finance",
-      "title": "中美贸易休战再延长半年至 2027 年 7 月",
-      "summary": "双方正式同意延长现有安排至 2027 年 7 月 10 日，维持现行关税上限并延续部分出口管制暂停措施，缓解跨国供应链不确定性。",
-      "source": "Edward Jones 市场周报",
+      "title": "火箭运力？撑不起商业航天的万亿资本故事",
+      "summary": "OpenAI、英伟达押注太空算力，也不能掩盖蓝色起源的估值虚高",
+      "source": "钛媒体",
       "date": "2026-12-26",
-      "url": "https://www.edwardjones.com/"
+      "url": "https://www.tmtpost.com/8253391.html"
     },
     {
-      "id": "fin-santa-rally",
+      "id": "fin-cdc714e488",
       "category": "finance",
-      "title": "美股年末收涨，进入传统“圣诞行情”窗口",
-      "summary": "标普 500 单周上涨约 1.8%，通信服务与地产板块领涨，欧洲及亚太主要股指普遍跟进收高。",
-      "source": "Edward Jones 市场周报",
+      "title": "理财企稳了吗？",
+      "summary": "天风证券认为，中国理财市场出现修复迹象，但尚难言全面企稳。净值回升能否重新赢得客户信心，将决定年末及明年一季度的资金去留。",
+      "source": "华尔街见闻",
       "date": "2026-12-26",
-      "url": "https://www.edwardjones.com/"
+      "url": "https://wallstreetcn.com/articles/3788977"
     },
     {
-      "id": "fin-pce-divergence",
+      "id": "fin-94e74724d6",
       "category": "finance",
-      "title": "美国核心 PCE 同比约 3.4%，消费与信心分化",
-      "summary": "个人消费支出保持韧性，但耐用品订单回落、咨商会消费者信心指数明显下跌，反映高利率环境下各行业冷暖不均。",
-      "source": "Seeking Alpha",
-      "date": "2026-12-25",
-      "url": "https://seekingalpha.com/"
+      "title": "中国智能穿戴消费升温 前11月AI眼镜网上零售额同比增83.3%",
+      "summary": "中国国际电子商务中心主任徐兴锋26日在江西南昌表示，商务部大数据监测显示，今年1月至11月的重点监测平台智能穿戴产品网上零售额同比增长14.5%…",
+      "source": "中新网财经",
+      "date": "2026-12-26",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755416.shtml"
     },
     {
-      "id": "fin-treasury-yield",
+      "id": "fin-a772f4499f",
       "category": "finance",
-      "title": "10 年期美债收益率徘徊 5% 关口",
-      "summary": "面对黏性通胀与美联储偏鹰利率路径，债市定价更趋谨慎，市场预期后续宽松节奏将明显放缓。",
-      "source": "CBS News / 债券市场",
-      "date": "2026-12-25",
-      "url": "https://www.cbsnews.com/"
+      "title": "比亚迪第3000座闪充高速站正式落成",
+      "summary": "12月26日，比亚迪第3000座闪充高速站于吉林省松原市查干湖服务区正式落成。从第1座闪充高速站到第3000座闪充高速站仅用9个月，超额完成年度建设目标。",
+      "source": "界面新闻",
+      "date": "2026-12-26",
+      "url": "https://www.jiemian.com/article/15491938.html"
+    },
+    {
+      "id": "fin-9a53c44650",
+      "category": "finance",
+      "title": "茅台公布渠道新政，非标产品代售佣金最高档升至8%",
+      "summary": "贵州茅台正在完善非标产品代售模式的渠道激励机制。 12月26日，2027年贵州茅台酒全国渠道商会在贵阳召开。",
+      "source": "华尔街见闻",
+      "date": "2026-12-26",
+      "url": "https://wallstreetcn.com/articles/3788976"
     }
   ]
 };
