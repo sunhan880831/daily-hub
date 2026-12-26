@@ -105,6 +105,46 @@
     return result;
   }
 
+  function sortByKey(list, keyName) {
+    if (!Array.isArray(list)) return [];
+    return list.slice().sort(function (a, b) {
+      var ka = String((a && a[keyName]) || '');
+      var kb = String((b && b[keyName]) || '');
+      return ka.localeCompare(kb);
+    });
+  }
+
+  function normalizeStringArray(list) {
+    if (!Array.isArray(list)) return [];
+    var seen = Object.create(null);
+    var out = [];
+    for (var i = 0; i < list.length; i++) {
+      var val = String(list[i] || '').trim();
+      if (val && !seen[val]) {
+        seen[val] = true;
+        out.push(val);
+      }
+    }
+    out.sort();
+    return out;
+  }
+
+  function canonicalPayload(st) {
+    var s = st && typeof st === 'object' ? st : {};
+    return JSON.stringify({
+      tasks: sortByKey(s.tasks, 'id'),
+      ledger: sortByKey(s.ledger, 'id'),
+      customBooks: sortByKey(s.customBooks, 'id'),
+      vocabCheckins: sortByKey(s.vocabCheckins, 'id'),
+      readBookIds: normalizeStringArray(s.readBookIds),
+      learnedWordIds: normalizeStringArray(s.learnedWordIds)
+    });
+  }
+
+  function statesEqual(a, b) {
+    return canonicalPayload(a) === canonicalPayload(b);
+  }
+
   function mergeState(localState, remoteState) {
     var nowMs = Date.now();
     var loc = localState && typeof localState === 'object' ? localState : {};
@@ -128,9 +168,10 @@
       return out;
     }
 
+    var maxUpdatedAt = Math.max(Number(loc.updatedAt || 0), Number(rem.updatedAt || 0));
     return {
       version: 1,
-      updatedAt: Math.max(Number(loc.updatedAt || 0), Number(rem.updatedAt || 0), nowMs),
+      updatedAt: maxUpdatedAt > 0 ? maxUpdatedAt : nowMs,
       tasks: mergeById(loc.tasks, rem.tasks, nowMs),
       ledger: mergeById(loc.ledger, rem.ledger, nowMs),
       customBooks: mergeById(loc.customBooks, rem.customBooks, nowMs),
@@ -318,13 +359,29 @@
 
       return readGistContent(gistObj, token).then(function (remoteState) {
         var merged = mergeState(localState, remoteState);
+        var remoteSame = remoteState ? statesEqual(merged, remoteState) : false;
+        var localSame = statesEqual(merged, localState);
+
+        if (remoteSame) {
+          var savedNoWrite = saveConfig({
+            token: token,
+            gistId: gistObj.id,
+            lastSyncAt: Date.now()
+          });
+          return {
+            state: merged,
+            config: savedNoWrite,
+            action: localSame ? 'noop' : 'pulled'
+          };
+        }
+
         return updateGist(token, gistObj.id, merged).then(function () {
           var saved = saveConfig({
             token: token,
             gistId: gistObj.id,
             lastSyncAt: Date.now()
           });
-          return { state: merged, config: saved, action: 'merged' };
+          return { state: merged, config: saved, action: 'pushed' };
         });
       });
     });
@@ -339,6 +396,7 @@
     loadGeminiKey: loadGeminiKey,
     saveGeminiKey: saveGeminiKey,
     clearGeminiKey: clearGeminiKey,
+    statesEqual: statesEqual,
     mergeState: mergeState,
     encodePairingCode: encodePairingCode,
     decodePairingCode: decodePairingCode,

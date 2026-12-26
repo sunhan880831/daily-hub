@@ -1897,6 +1897,30 @@ button {
   color: var(--dot-warn);
 }
 
+.field-label-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 8px 0 4px;
+}
+
+.field-label-row .field-label {
+  margin: 0;
+}
+
+.inline-ext-link {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.inline-ext-link:active {
+  opacity: 0.7;
+}
+
 .field-label {
   display: block;
   margin: 8px 0 4px;
@@ -1905,11 +1929,16 @@ button {
   color: var(--ink-2);
 }
 
+.export-code-box,
 .import-code-box {
   margin-top: 10px;
   display: flex;
   flex-direction: column;
   gap: 8px;
+}
+
+.export-code-box .sheet-desc {
+  margin: 0;
 }
 
 /* Toast 提示 */

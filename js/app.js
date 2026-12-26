@@ -169,6 +169,7 @@
   var toastTimer = null;
   var isSyncing = false;
   var lastSyncError = '';
+  var lastAutoSyncAt = 0;
 
   /* DOM 快捷引用 */
   function $(id) {
@@ -1770,12 +1771,22 @@
     document.body.style.overflow = 'hidden';
   }
 
+  function clearExportCodeBox() {
+    var box = $('export-code-box');
+    var out = $('export-code-output');
+    if (out) out.value = '';
+    if (box) box.classList.add('is-hidden');
+  }
+
   function closeSheet(id) {
     var el = $(id);
     if (!el) return;
     el.classList.add('is-hidden');
     el.setAttribute('aria-hidden', 'true');
     document.body.style.overflow = '';
+    if (id === 'sync-backdrop') {
+      clearExportCodeBox();
+    }
   }
 
   function setupSheets() {
@@ -1818,15 +1829,26 @@
 
     return window.DailySync.syncNow(state, overrideCfg)
       .then(function (res) {
-        state = res.state;
-        saveState(true);
+        lastAutoSyncAt = Date.now();
+        if (res.action !== 'noop') {
+          state = res.state;
+          saveState(true);
+          renderTasks();
+          renderBook();
+          renderVocab();
+          renderLedger();
+        }
         $('sync-gist-input').value = res.config.gistId || '';
-        renderTasks();
-        renderBook();
-        renderVocab();
-        renderLedger();
         if (!silent) {
-          showToast(res.action === 'created' ? '已新建私有云库并完成同步' : '已与云端双向同步');
+          if (res.action === 'created') {
+            showToast('已新建私有云库并完成同步');
+          } else if (res.action === 'noop') {
+            showToast('云端已是最新，数据一致');
+          } else if (res.action === 'pulled') {
+            showToast('已从云端拉取最新数据');
+          } else {
+            showToast('已与云端同步最新数据');
+          }
         }
       })
       .catch(function (err) {
@@ -1905,15 +1927,33 @@
     $('btn-copy-code').addEventListener('click', function () {
       try {
         var code = window.DailySync.encodePairingCode();
+        var box = $('export-code-box');
+        var out = $('export-code-output');
+        out.value = code;
+        box.classList.remove('is-hidden');
         copyText(code).then(function () {
           showToast('已复制换机配置码（仅限本人使用）');
         }).catch(function () {
-          showToast('复制失败，请手动查看令牌信息');
+          out.focus();
+          out.select();
+          showToast('请长按下方框内配置码手动复制');
         });
       } catch (err) {
         showToast(err.message);
       }
     });
+
+    $('btn-select-export-code').addEventListener('click', function () {
+      var out = $('export-code-output');
+      out.focus();
+      out.select();
+      if (out.setSelectionRange) {
+        out.setSelectionRange(0, out.value.length);
+      }
+      showToast('已全选配置码');
+    });
+
+    $('btn-hide-export-code').addEventListener('click', clearExportCodeBox);
 
     $('btn-toggle-import-code').addEventListener('click', function () {
       $('import-code-box').classList.toggle('is-hidden');
@@ -2031,7 +2071,21 @@
       }
     });
 
+    if (typeof window.addEventListener === 'function') {
+      window.addEventListener('focus', function () {
+        checkDateRollover();
+        if (window.DailySync && window.DailySync.isConfigured() && Date.now() - lastAutoSyncAt >= 15000) {
+          runSync(true);
+        }
+      });
+    }
+
     setInterval(checkDateRollover, 60000);
+    setInterval(function () {
+      if (!document.hidden && window.DailySync && window.DailySync.isConfigured()) {
+        runSync(true);
+      }
+    }, 90000);
 
     if (window.DailySync && window.DailySync.isConfigured()) {
       runSync(true);

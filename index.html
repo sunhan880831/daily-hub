@@ -395,9 +395,12 @@
       <div class="sheet-body">
         <section class="sheet-section">
           <h4 class="sheet-sec-title">GitHub 私有 Gist 免费同步</h4>
-          <p class="sheet-desc">填入仅勾选 gist 权限的个人令牌即可自动创建私有数据仓，换手机打开后可双向同步清单、单词打卡、已读进度、收藏书籍和重要记事。</p>
+          <p class="sheet-desc">填入仅勾选 gist 权限的个人令牌（有效期选 No expiration 即可永久同步不断线），换手机打开后会自动双向同步清单、单词打卡、已读进度、收藏书籍和重要记事。</p>
 
-          <label class="field-label" for="sync-token-input">GitHub 个人令牌（Token）</label>
+          <div class="field-label-row">
+            <label class="field-label" for="sync-token-input">GitHub 个人令牌（Token）</label>
+            <a class="inline-ext-link" href="https://github.com/settings/tokens/new?description=daily-hub-sync&amp;scopes=gist" target="_blank" rel="noopener noreferrer">去 GitHub 生成钥匙 →</a>
+          </div>
           <input type="password" class="text-input" id="sync-token-input" placeholder="ghp_... 或 github_pat_..." autocomplete="off">
 
           <label class="field-label" for="sync-gist-input">私有 Gist ID（首次可留空，自动发现或创建）</label>
@@ -416,6 +419,14 @@
           <div class="form-actions">
             <button type="button" class="btn-outline" id="btn-copy-code">复制换机配置码</button>
             <button type="button" class="btn-outline" id="btn-toggle-import-code">导入配置码</button>
+          </div>
+          <div class="export-code-box is-hidden" id="export-code-box">
+            <p class="sheet-desc">若浏览器未自动复制，请长按或全选下方配置码手动复制（仅限本人使用）：</p>
+            <textarea class="text-input text-area num" id="export-code-output" rows="3" readonly aria-label="换机配置码"></textarea>
+            <div class="form-actions">
+              <button type="button" class="btn-outline" id="btn-select-export-code">全选</button>
+              <button type="button" class="btn-outline" id="btn-hide-export-code">隐藏</button>
+            </div>
           </div>
           <div class="import-code-box is-hidden" id="import-code-box">
             <textarea class="text-input text-area num" id="import-code-input" rows="3" placeholder="粘贴以 DAILYHUB1: 开头的配置码"></textarea>
