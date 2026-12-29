@@ -2,8 +2,9 @@ name: 每日自动更新要闻
 
 on:
   schedule:
-    # 每天 UTC 23:30 = 北京时间次日 07:30
+    # 每天 UTC 23:30 / 11:30 = 北京时间每日 07:30 与 19:30（早晚各巡检一次，防漏掉限时重置）
     - cron: '30 23 * * *'
+    - cron: '30 11 * * *'
   workflow_dispatch:
 
 permissions:

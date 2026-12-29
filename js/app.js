@@ -150,6 +150,10 @@
       if (cached && Array.isArray(cached.items) && cached.items.length > 0) {
         var cDate = String(cached.updatedAt || '');
         var bDate = String(bundled.updatedAt || '');
+        /* 升级当天若本地旧缓存尚无 resetWatch 而内置数据已包含，则优先用内置数据 */
+        if (bundled.resetWatch && !cached.resetWatch && cDate <= bDate) {
+          return bundled;
+        }
         if (cDate >= bDate) {
           return cached;
         }
@@ -193,6 +197,7 @@
   var taskTab = 'today';
   var newsTab = 'all';
   var expandedNewsId = null;
+  var expandedWatchId = null;
   var ledgerTab = 'all';
   var editingLedgerId = null;
   var formKind = 'memo';
@@ -526,7 +531,108 @@
     });
   }
 
-  /* 模块 2：AI 与金融要闻 */
+  /* 模块 2：AI 与金融要闻 + AI 必备额度重置监测 */
+  var RESET_WATCH_DEFAULTS = [
+    { id: 'codex', name: 'Codex', alias: 'OpenAI' },
+    { id: 'antigravity', name: '反重力', alias: 'Antigravity' },
+    { id: 'claude', name: 'Claude', alias: 'Anthropic' }
+  ];
+
+  function renderResetWatch() {
+    var box = $('news-reset-watch');
+    if (!box) return;
+
+    if (newsTab === 'finance') {
+      box.classList.add('is-hidden');
+      return;
+    }
+    box.classList.remove('is-hidden');
+
+    var rw = newsData && newsData.resetWatch && typeof newsData.resetWatch === 'object'
+      ? newsData.resetWatch
+      : null;
+    var windowDays = rw && Number(rw.windowDays) > 0 ? Number(rw.windowDays) : 3;
+    var checkedAt = rw && rw.checkedAt ? String(rw.checkedAt).slice(5, 16).replace('-', '.') : '';
+    var metaText = checkedAt ? ('检于 ' + checkedAt) : ('近' + windowDays + '日监测');
+
+    var byId = {};
+    if (rw && Array.isArray(rw.tools)) {
+      rw.tools.forEach(function (t) {
+        if (t && t.id) byId[String(t.id)] = t;
+      });
+    }
+
+    var rowsHtml = RESET_WATCH_DEFAULTS.map(function (def) {
+      var info = byId[def.id] || {};
+      var hasReset = Boolean(info.hasReset);
+      var status = hasReset ? (info.status === 'today' ? 'today' : 'recent') : 'none';
+      var statusLabel = String(info.statusLabel || (hasReset ? (status === 'today' ? '有新重置' : '近' + windowDays + '日有重置') : '暂无重置'));
+      var name = String(info.name || def.name);
+      var alias = String(info.alias || def.alias);
+      var headline = hasReset ? String(info.headline || '') : '';
+      var source = String(info.source || '');
+      var dateShort = info.date ? String(info.date).slice(5).replace('-', '.') : '';
+      var subMeta = [source, dateShort].filter(Boolean).join(' · ');
+      var summary = String(info.summary || ('近 ' + windowDays + ' 日未监测到官方额度重置新闻。'));
+      var isExpanded = expandedWatchId === def.id;
+
+      var linksHtml = '';
+      if (isExpanded && hasReset) {
+        var rawItems = Array.isArray(info.items) && info.items.length > 0
+          ? info.items.slice(0, 2)
+          : (info.url ? [{ source: source || '查看原文', url: info.url }] : []);
+        var validLinks = rawItems.map(function (it, idx) {
+          var safeHref = sanitizeUrl(it && it.url);
+          if (!safeHref) return '';
+          var labelText = (it && it.source) ? ('来源 ' + (idx + 1) + '：' + it.source) : ('查看原文 ' + (idx + 1));
+          return '<a class="news-ext-link" href="' + escapeHtml(safeHref) + '" target="_blank" rel="noopener noreferrer">' +
+            escapeHtml(labelText) + ' ' + ICONS.external + '</a>';
+        }).filter(Boolean);
+        if (validLinks.length > 0) {
+          linksHtml = '<div class="reset-watch-links">' + validLinks.join('') + '</div>';
+        }
+      }
+
+      var detailSummary = isExpanded
+        ? (hasReset
+          ? summary
+          : (summary + (checkedAt ? ('（最近检查：' + checkedAt + '）') : '')))
+        : '';
+
+      return '<li class="reset-watch-item">' +
+        '<button type="button" class="reset-watch-btn" data-watch-id="' + escapeHtml(def.id) + '" aria-expanded="' + (isExpanded ? 'true' : 'false') + '">' +
+          '<div class="reset-watch-row">' +
+            '<div class="reset-watch-name-wrap">' +
+              '<span class="reset-watch-name">' + escapeHtml(name) + '</span>' +
+              '<span class="reset-watch-alias">' + escapeHtml(alias) + '</span>' +
+            '</div>' +
+            '<span class="reset-status-pill is-' + status + '">' + escapeHtml(statusLabel) + '</span>' +
+          '</div>' +
+          (hasReset && headline
+            ? '<p class="reset-watch-headline">' + escapeHtml(headline) + '</p>' +
+              (subMeta ? '<p class="reset-watch-submeta num">' + escapeHtml(subMeta) + '</p>' : '')
+            : '') +
+        '</button>' +
+        (isExpanded
+          ? '<div class="reset-watch-detail">' +
+              '<p class="reset-watch-summary">' + escapeHtml(detailSummary) + '</p>' +
+              linksHtml +
+            '</div>'
+          : '') +
+      '</li>';
+    }).join('');
+
+    box.innerHTML =
+      '<div class="reset-watch-head">' +
+        '<div class="reset-watch-title-group">' +
+          '<span class="reset-watch-badge">必备</span>' +
+          '<span class="reset-watch-title">额度重置每日监测</span>' +
+        '</div>' +
+        '<span class="reset-watch-meta num">' + escapeHtml(metaText) + '</span>' +
+      '</div>' +
+      '<ul class="reset-watch-list">' + rowsHtml + '</ul>';
+  }
+
   function renderNews() {
     document.querySelectorAll('[data-news-tab]').forEach(function (btn) {
       var active = btn.getAttribute('data-news-tab') === newsTab;
@@ -536,6 +642,8 @@
 
     var updatedText = newsData.updatedAt ? formatDisplayDate(newsData.updatedAt) : '未知';
     $('news-updated').textContent = '更新于 ' + updatedText;
+
+    renderResetWatch();
 
     var allItems = Array.isArray(newsData.items) ? newsData.items : [];
     var items = newsTab === 'all' ? allItems : allItems.filter(function (item) {
@@ -619,6 +727,18 @@
       expandedNewsId = expandedNewsId === id ? null : id;
       renderNews();
     });
+
+    var resetWatchBox = $('news-reset-watch');
+    if (resetWatchBox) {
+      resetWatchBox.addEventListener('click', function (e) {
+        if (e.target.closest('a')) return;
+        var btn = e.target.closest('.reset-watch-btn');
+        if (!btn) return;
+        var id = btn.getAttribute('data-watch-id');
+        expandedWatchId = expandedWatchId === id ? null : id;
+        renderResetWatch();
+      });
+    }
 
     $('btn-refresh-news').addEventListener('click', function () {
       refreshNewsFromServer(false);
