@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "mode": "rss-cn",
   "resetWatch": {
-    "checkedAt": "2026-12-29 22:55",
+    "checkedAt": "2026-12-30 07:59",
     "windowDays": 3,
     "tools": [
       {
@@ -63,25 +63,25 @@
         "hasReset": true,
         "status": "recent",
         "statusLabel": "近3日有重置",
-        "headline": "Anthropic Faces Subscriber Complaints Over Disappearing Claude Limit Resets",
-        "summary": "英文快讯（Analytics Insight · 12月27日）：监测到 Claude 额度重置动态，建议及时查看客户端或官网额度面板。",
-        "source": "Analytics Insight",
+        "headline": "Anthropic gives eligible paid Claude users a usage reset and temporary usage savings",
+        "summary": "英文快讯（Online Tech Tips · 12月27日）：监测到 Claude 额度重置动态，建议及时查看客户端或官网额度面板。",
+        "source": "Online Tech Tips",
         "date": "2026-12-27",
-        "url": "https://www.analyticsinsight.net/news/anthropic-faces-subscriber-complaints-over-disappearing-claude-limit-resets",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNGEzTEVXQTcxTk5fMXQtOUh2cEQ4SWJrSDAtN3RZeDdvdkQzQUdOb1hFVUJpQVRMalgzcm9US1VuMjBPS2Z5d1Z5bUpEdl9ScFF6bUlKb1hGckp6NWc1TFV1MkFpakI0dl9SUjNfckYyS01jWU50Q0dRYWZKZllfRVJHOWs?oc=5",
         "items": [
-          {
-            "title": "Anthropic Faces Subscriber Complaints Over Disappearing Claude Limit Resets",
-            "summary": "英文快讯（Analytics Insight · 12月27日）：监测到 Claude 额度重置动态，建议及时查看客户端或官网额度面板。",
-            "source": "Analytics Insight",
-            "date": "2026-12-27",
-            "url": "https://www.analyticsinsight.net/news/anthropic-faces-subscriber-complaints-over-disappearing-claude-limit-resets"
-          },
           {
             "title": "Anthropic gives eligible paid Claude users a usage reset and temporary usage savings",
             "summary": "英文快讯（Online Tech Tips · 12月27日）：监测到 Claude 额度重置动态，建议及时查看客户端或官网额度面板。",
             "source": "Online Tech Tips",
             "date": "2026-12-27",
-            "url": "https://www.online-tech-tips.com/claude-holiday-usage-promotion-reset-expired/"
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNGEzTEVXQTcxTk5fMXQtOUh2cEQ4SWJrSDAtN3RZeDdvdkQzQUdOb1hFVUJpQVRMalgzcm9US1VuMjBPS2Z5d1Z5bUpEdl9ScFF6bUlKb1hGckp6NWc1TFV1MkFpakI0dl9SUjNfckYyS01jWU50Q0dRYWZKZllfRVJHOWs?oc=5"
+          },
+          {
+            "title": "How to Claim Claude’s Free Holiday Usage Reset Before It Expires",
+            "summary": "英文快讯（The Mac Observer · 12月27日）：监测到 Claude 额度重置动态，建议及时查看客户端或官网额度面板。",
+            "source": "The Mac Observer",
+            "date": "2026-12-27",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQN3ZfQllmVWkxMDREcjVBRFpJcUROTFJVOU9NVmh2WVI1dDZwUTFzUjBobkFUYWhYRlBLMFJHXzJSd1ZjeWI1Sm84YlFlakFtWXBmaXAydlo3MUpCcUpSQXZBSUNsMC11VnFCbjZrVHdjX3REeUlUSUFoeEZhb2pKNmhMQXdWZHRvN0lDNTdKZjE5OUd5ajdoWGp0QmU1QQ?oc=5"
           }
         ]
       }
@@ -98,13 +98,13 @@
       "url": "https://www.qbitai.com/2026/12/520025.html"
     },
     {
-      "id": "ai-4b75ded274",
+      "id": "ai-a970605e1c",
       "category": "ai",
-      "title": "韩国警方破获利用 AI 参与美国大学入学考试作弊案，30 人被移送检方",
-      "summary": "据韩国《朝鲜日报》（Chosun Ilbo）当地时间 12 月 29 日报道，韩国警方已逮捕并将 30 名涉嫌在美国大学入学考试中进行有组织作弊的人员移送检方…",
+      "title": "摩托罗拉首款宽屏折叠手机 Razr Flex 27 偷跑：5000mAh 电池 + 165Hz 高刷屏",
+      "summary": "科技媒体 GSMArena 昨日（12 月 29 日）发布博文， 报道称摩托罗拉首款宽屏折叠手机 Razr Flex 27 已偷跑现身意大利 eBay 网站。",
       "source": "IT之家",
-      "date": "2026-12-29",
-      "url": "https://www.ithome.com/1/049/427.htm"
+      "date": "2026-12-30",
+      "url": "https://www.ithome.com/1/049/451.htm"
     },
     {
       "id": "ai-1e84d8f8b2",
@@ -116,49 +116,49 @@
       "url": "https://www.ifanr.com/1705128?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "id": "ai-0ff6ea5a4d",
+      "id": "ai-0e3a2ef83c",
       "category": "ai",
-      "title": "智元姚卯青：没有人比我们更懂部署，规模化已成护城河",
-      "summary": "技术叙事主导着2026年上半年整个具身智能行业，那时大家关心的还是技术路线的分歧和优劣：架构的创新、数据的优化、训练的投入、世界模型的引入等等。",
+      "title": "【钛晨报】2027年“两新”政策出炉，新购新能源车、家庭清洁机器人等纳入“国补”；事关央企稳市，国资委重磅发声；单抗类生",
+      "summary": "创业板做市商制度正式落地；马斯克否认SpaceX获得英伟达特殊价格优惠；六部门出手，四类贷款贴息政策延至2027年底；智元机器人发布首个“具身偶像”；",
       "source": "钛媒体",
-      "date": "2026-12-29",
-      "url": "https://www.tmtpost.com/8255718.html"
+      "date": "2026-12-30",
+      "url": "https://www.tmtpost.com/8257030.html"
     },
     {
-      "id": "fin-744dd93245",
+      "id": "fin-695304a781",
       "category": "finance",
-      "title": "揭秘谷歌AI“爆款工厂”：小团队、快速试错，用几十次小赌注换下一个大赢家",
-      "summary": "谷歌正试图通过小团队、高频率的产品实验，从密集的AI创新中寻找下一个消费级爆款。",
-      "source": "华尔街见闻",
-      "date": "2026-12-29",
-      "url": "https://wallstreetcn.com/articles/3789155"
-    },
-    {
-      "id": "fin-fccbc464ca",
-      "category": "finance",
-      "title": "消费品以旧换新政策突出精准化精细化",
-      "summary": "2027年，“国补”迎来新变化。",
+      "title": "关税调整从哪些方面惠及产业和居民？",
+      "summary": "2027年1月1日起我国调整部分商品关税税率税目",
       "source": "中新网财经",
-      "date": "2026-12-29",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756917.shtml"
+      "date": "2026-12-30",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10756973.shtml"
     },
     {
-      "id": "fin-4623c80d5e",
+      "id": "fin-81e1f885a8",
       "category": "finance",
-      "title": "教育部发布国家高等教育智慧教育平台2.0",
-      "summary": "来自 界面新闻 的最新中文资讯，点击展开查看原文详情。",
+      "title": "界面快评 | 李阳感恩环卫工，何须下跪？",
+      "summary": "尊重一个职业，不应借他们制造噱头、消费流量，而应关心他们的劳动权益，关心他们的报酬和社会保障水平，关心相关的政策进步。",
       "source": "界面新闻",
-      "date": "2026-12-29",
-      "url": "https://www.jiemian.com/article/15502479.html"
+      "date": "2026-12-30",
+      "url": "https://www.jiemian.com/article/15502415.html"
     },
     {
-      "id": "fin-052396be20",
+      "id": "fin-bb5e58b61c",
       "category": "finance",
-      "title": "AI写法案太快，律师改不过来了！美国国会拟大幅扩招法律顾问",
-      "summary": "生成式AI正在加速进入专业工作流程，但效率提升也带来了新的审核压力。",
-      "source": "华尔街见闻",
-      "date": "2026-12-29",
-      "url": "https://wallstreetcn.com/articles/3789153"
+      "title": "冰雪游、跨境游持续升温 中转组合航线机票或有“捡漏”机会",
+      "summary": "北方冰雪季如约而至，深圳机场迎来大批“追雪旅客”。不少市民打包好羽绒服、雪地靴，奔赴哈尔滨、雪乡、长白山、崇礼、阿勒泰等冰雪目的地，冰雪航线成为近期航司运营亮点之一。",
+      "source": "中新网财经",
+      "date": "2026-12-30",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-30/10756966.shtml"
+    },
+    {
+      "id": "fin-3f9807286d",
+      "category": "finance",
+      "title": "2027年全球经济：温和增长下的四大结构性风险 | 界面预言家",
+      "summary": "2027年全球经济面临的核心风险包括：AI投资回报不及预期；地缘冲突带来二次冲击；科技竞争升级，放大AI投资脆弱性；主权风险溢价抬升，股债或同时承压。",
+      "source": "界面新闻",
+      "date": "2026-12-30",
+      "url": "https://www.jiemian.com/article/15501134.html"
     }
   ]
 }
