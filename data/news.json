@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "mode": "rss-cn",
   "resetWatch": {
-    "checkedAt": "2026-12-31 20:11",
+    "checkedAt": "2027-01-01 07:58",
     "windowDays": 3,
     "tools": [
       {
@@ -12,25 +12,25 @@
         "hasReset": true,
         "status": "today",
         "statusLabel": "有新重置",
-        "headline": "2026 年最后一次？OpenAI Tibo 暗讽 Anthropic Claude 事件，还要再为大家重置一次",
-        "summary": "在 Claude 负责人因“间谍软件”风波发文致歉后，OpenAI 平台部门负责人 Thibault Sottiaux（Tibo）直接逐句照抄，就 Codex 用量限额反复重置一事道歉…",
-        "source": "IT之家",
+        "headline": "OpenAI Codex负责人Tibo：已安排明日再次重置用户额度",
+        "summary": "12月31日，OpenAI Codex 负责人 Tibo（Thibault Sottiaux）在X上以“道歉”口吻发文称…",
+        "source": "腾讯网",
         "date": "2026-12-31",
-        "url": "https://www.ithome.com/1/050/524.htm",
+        "url": "https://news.qq.com/rain/a/20261231A09VT900",
         "items": [
-          {
-            "title": "2026 年最后一次？OpenAI Tibo 暗讽 Anthropic Claude 事件，还要再为大家重置一次",
-            "summary": "在 Claude 负责人因“间谍软件”风波发文致歉后，OpenAI 平台部门负责人 Thibault Sottiaux（Tibo）直接逐句照抄，就 Codex 用量限额反复重置一事道歉…",
-            "source": "IT之家",
-            "date": "2026-12-31",
-            "url": "https://www.ithome.com/1/050/524.htm"
-          },
           {
             "title": "OpenAI Codex负责人Tibo：已安排明日再次重置用户额度",
             "summary": "12月31日，OpenAI Codex 负责人 Tibo（Thibault Sottiaux）在X上以“道歉”口吻发文称…",
             "source": "腾讯网",
             "date": "2026-12-31",
             "url": "https://news.qq.com/rain/a/20261231A09VT900"
+          },
+          {
+            "title": "2026 年最后一次？OpenAI Tibo 暗讽Anthropic Claude 事件，还要再为大家重置一次- 产业链",
+            "summary": "来自 光通信Pro 的最新报道（12月31日），监测到 Codex 额度重置相关动态，可展开查看原文。",
+            "source": "光通信Pro",
+            "date": "2026-12-31",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40T0piempod2c3XzNVZzVPWUw2X052djFMMVhLdXNxU0stYzNERWJOTmw1M3FqQW1Bd3U4MG5HbDRBRm9hbUJ6a0Fmd21tY1RMQmRjTTFpbw?oc=5"
           }
         ]
       },
@@ -63,25 +63,25 @@
         "hasReset": true,
         "status": "today",
         "statusLabel": "有新重置",
-        "headline": "2026 年最后一次？OpenAI Tibo 暗讽 Anthropic Claude 事件，还要再为大家重置一次",
-        "summary": "在 Claude 负责人因“间谍软件”风波发文致歉后，OpenAI 平台部门负责人 Thibault Sottiaux（Tibo）直接逐句照抄，就 Codex 用量限额反复重置一事道歉…",
-        "source": "IT之家",
+        "headline": "2026 年最后一次？OpenAI Tibo 暗讽Anthropic Claude 事件，还要再为大家重置一次- 产业链",
+        "summary": "来自 光通信Pro 的最新报道（12月31日），监测到 Claude 额度重置相关动态，可展开查看原文。",
+        "source": "光通信Pro",
         "date": "2026-12-31",
-        "url": "https://www.ithome.com/1/050/524.htm",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40T0piempod2c3XzNVZzVPWUw2X052djFMMVhLdXNxU0stYzNERWJOTmw1M3FqQW1Bd3U4MG5HbDRBRm9hbUJ6a0Fmd21tY1RMQmRjTTFpbw?oc=5",
         "items": [
           {
-            "title": "2026 年最后一次？OpenAI Tibo 暗讽 Anthropic Claude 事件，还要再为大家重置一次",
-            "summary": "在 Claude 负责人因“间谍软件”风波发文致歉后，OpenAI 平台部门负责人 Thibault Sottiaux（Tibo）直接逐句照抄，就 Codex 用量限额反复重置一事道歉…",
-            "source": "IT之家",
+            "title": "2026 年最后一次？OpenAI Tibo 暗讽Anthropic Claude 事件，还要再为大家重置一次- 产业链",
+            "summary": "来自 光通信Pro 的最新报道（12月31日），监测到 Claude 额度重置相关动态，可展开查看原文。",
+            "source": "光通信Pro",
             "date": "2026-12-31",
-            "url": "https://www.ithome.com/1/050/524.htm"
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40T0piempod2c3XzNVZzVPWUw2X052djFMMVhLdXNxU0stYzNERWJOTmw1M3FqQW1Bd3U4MG5HbDRBRm9hbUJ6a0Fmd21tY1RMQmRjTTFpbw?oc=5"
           },
           {
-            "title": "Claude 陷“间谍软件”风波，OpenAI 顺势补刀并连送两天 AI 额度重置",
-            "summary": "来自 新浪财经 的最新报道（12月30日），监测到 Claude 额度重置相关动态，可展开查看原文。",
-            "source": "新浪财经",
+            "title": "AI Updates — December 28: Claude Opus 5.6 is out with double usage, citations to papers th",
+            "summary": "英文快讯（Buttondown · 12月30日）：监测到 Claude 额度重置动态，建议及时查看客户端或官网额度面板。",
+            "source": "Buttondown",
             "date": "2026-12-30",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41eHJHTW91aTh3VDR2UzN0aDM5QkxVR2kxZExLMHVhUzF5dWhISGpfWjM1RHY0UUtpUVhYdmllMHgtSWtQNmdJRFlfNWVaT2JkajZJNUNvcjFpZ2FfUXE3YVJiTHZRUzdfSWFSc2t1UENHdlNrNExVc3M5NWRhUk0?oc=5"
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdFllc25ZSkVVNi1iMVkxcE9WMnN0N242VUxVRFFza01BbzNsZWNLSmdNOXU4aC1RVURXMk54b3BxQ2hmZ1NscFMtWWM5X2xpcEtJUDFBMFlyRE1zMkljR1lDMUtWMVlyakJPS1VPb0c0eWloV19FOWMtZC1qVFZDLVRVZUNXeUxpUFRoTE9FaFlMS3p4SGZFS2lIXzBIQ00tVXhQQm1PUkVvYTByclE?oc=5"
           }
         ]
       }
@@ -98,13 +98,13 @@
       "url": "https://www.qbitai.com/2026/12/520277.html"
     },
     {
-      "id": "ai-6e7b51c17a",
+      "id": "ai-2d1f97d42a",
       "category": "ai",
-      "title": "开发者注意：谷歌 Gemini 3.8 Flash、3.6 Flash API 明日起涨价 100%，输入输出全部恢复标",
-      "summary": "谷歌 Gemini API 部分 Flash 模型的付费价格将于 2027 年 1 月 1 日正式翻倍。",
+      "title": "法国国家安全证件局官网遭黑客入侵，护照、驾照办理等服务全面暂停",
+      "summary": "据彭博社报道，当地时间 2026 年 12 月 31 日，负责管理护照、驾驶证等证件办理系统的法国国家安全证件局（France Titres – ANTS）官网遭到黑客入侵…",
       "source": "IT之家",
-      "date": "2026-12-31",
-      "url": "https://www.ithome.com/1/050/618.htm"
+      "date": "2027-01-01",
+      "url": "https://www.ithome.com/1/050/677.htm"
     },
     {
       "id": "ai-2b28747c87",
@@ -116,49 +116,49 @@
       "url": "https://www.ifanr.com/1706048?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "id": "ai-9ac509e6f0",
+      "id": "ai-b7d6285663",
       "category": "ai",
-      "title": "中国拟立AI法，大厂迎来新考验",
-      "summary": "中国拟立AI法，大厂迎来新考验",
+      "title": "赵何娟：关于2027年的十二个重要判断｜钛媒体新年献词",
+      "summary": "2027年，人类正在同时进入一个智慧越来越便宜、资本却越来越昂贵的时代。当人工智能开始大规模参与财富的创造，谁将最终拥有这些财富？这里是关于2027的12个重要判断。",
       "source": "钛媒体",
-      "date": "2026-12-31",
-      "url": "https://www.tmtpost.com/8259269.html"
+      "date": "2027-01-01",
+      "url": "https://www.tmtpost.com/8259736.html"
     },
     {
-      "id": "fin-9d220c5460",
+      "id": "fin-8fd26f6a69",
       "category": "finance",
-      "title": "千里科技牵手北汽旗下元启，拓展吉利之外的智能汽车业务",
-      "summary": "千里科技在吉利体系之外的业务拓展取得新进展。 2026年12月31日，千里科技宣布与北汽集团全资子公司北京元启物理智能科技有限公司（以下简称“北京元启”）签署战略合作协议。",
+      "title": "美股四连跌收官2026、标普全年仍涨6%，油价与美铜暴涨，通胀预期重挫美债，美元全年涨超9%",
+      "summary": "美国总统特朗普宣布对进口精炼铜加征阶梯关税，叠加媒体曝光其正考虑恢复对伊朗大规模军事打击，2026年最后一个交易日通胀预期再度升温。",
       "source": "华尔街见闻",
-      "date": "2026-12-31",
-      "url": "https://wallstreetcn.com/articles/3789330"
+      "date": "2027-01-01",
+      "url": "https://wallstreetcn.com/articles/3789302"
     },
     {
-      "id": "fin-6b952bae88",
+      "id": "fin-7784144398",
       "category": "finance",
-      "title": "前11月中国国有企业利润总额同比增长1.4%",
-      "summary": "中国财政部2026年12月31日公布的数据显示，2026年1至11月，全国国有及国有控股企业(以下称国有企业)营业总收入同比下降3.3%，利润总额同比增长1.4%。",
+      "title": "国产商用飞机C909和C919载客超5000万人次",
+      "summary": "2026年，我国国产商用飞机迎来多个重要里程碑。大飞机C919累计承运旅客突破千万人次，首次执飞国际商业航线。支线客机C909迎来商业运营十周年，已成为我国支线航空运输市场的主力机型。",
       "source": "中新网财经",
       "date": "2026-12-31",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758122.shtml"
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758273.shtml"
     },
     {
-      "id": "fin-657bcce49c",
+      "id": "fin-9fb2e738fd",
       "category": "finance",
-      "title": "中指研究院 ：2026年千亿房企8家，百亿房企65家",
-      "summary": "中指研究院最新发布《2026年中国房企销售业绩解析》，2026年，100家房企销售总额为30754.4亿元，同比下降13.3%，降幅较上年收窄5.2个百分点。",
+      "title": "西昭高速通车，大凉山腹地再添川滇大通道",
+      "summary": "2027年1月1日0时，西昭高速通车，大凉山腹地新增一条连接川滇两省的交通大动脉。",
       "source": "界面新闻",
-      "date": "2026-12-31",
-      "url": "https://www.jiemian.com/article/15512357.html"
+      "date": "2027-01-01",
+      "url": "https://www.jiemian.com/article/15512881.html"
     },
     {
-      "id": "fin-bb39daffa7",
+      "id": "fin-a4cb185367",
       "category": "finance",
-      "title": "Claude“偷窥”门升级！Anthropic遭用户集体诉讼",
-      "summary": "Anthropic因在Claude桌面端秘密部署设备指纹识别程序Umber Finch，面临用户集体诉讼。",
+      "title": "长江证券：黄金牛市尚未终结，2027年一季度或筑底，布局不必等美联储降息",
+      "summary": "经历了从历史高点回撤逾三成的剧烈调整后，黄金牛市结束了吗？长江证券认为，黄金新周期正在进入下半场，而下一轮行情的启动，可能早于美联储首次降息。",
       "source": "华尔街见闻",
-      "date": "2026-12-31",
-      "url": "https://wallstreetcn.com/articles/3789325"
+      "date": "2027-01-01",
+      "url": "https://wallstreetcn.com/articles/3789355"
     }
   ]
 }
