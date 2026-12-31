@@ -2,7 +2,7 @@ window.__INITIAL_NEWS__ = {
   "updatedAt": "2026-12-31",
   "mode": "rss-cn",
   "resetWatch": {
-    "checkedAt": "2026-12-31 07:59",
+    "checkedAt": "2026-12-31 20:11",
     "windowDays": 3,
     "tools": [
       {
@@ -12,25 +12,25 @@ window.__INITIAL_NEWS__ = {
         "hasReset": true,
         "status": "today",
         "statusLabel": "有新重置",
-        "headline": "OpenAI Codex连续两天重置额度是什么原因？",
-        "summary": "OpenAI Codex在12月29日至30日连续两天重置额度，直接导火索是借Claude桌面版隐私争议“补刀”：12月29日Codex负责人Tibo用“间谍软件”梗宣布重置…",
-        "source": "cj",
-        "date": "2026-12-30",
-        "url": "https://cj.sina.com.cn/articles/view/7879776888/1d5abda7806801gn7j",
+        "headline": "2026 年最后一次？OpenAI Tibo 暗讽 Anthropic Claude 事件，还要再为大家重置一次",
+        "summary": "在 Claude 负责人因“间谍软件”风波发文致歉后，OpenAI 平台部门负责人 Thibault Sottiaux（Tibo）直接逐句照抄，就 Codex 用量限额反复重置一事道歉…",
+        "source": "IT之家",
+        "date": "2026-12-31",
+        "url": "https://www.ithome.com/1/050/524.htm",
         "items": [
           {
-            "title": "OpenAI Codex连续两天重置额度是什么原因？",
-            "summary": "OpenAI Codex在12月29日至30日连续两天重置额度，直接导火索是借Claude桌面版隐私争议“补刀”：12月29日Codex负责人Tibo用“间谍软件”梗宣布重置…",
-            "source": "cj",
-            "date": "2026-12-30",
-            "url": "https://cj.sina.com.cn/articles/view/7879776888/1d5abda7806801gn7j"
+            "title": "2026 年最后一次？OpenAI Tibo 暗讽 Anthropic Claude 事件，还要再为大家重置一次",
+            "summary": "在 Claude 负责人因“间谍软件”风波发文致歉后，OpenAI 平台部门负责人 Thibault Sottiaux（Tibo）直接逐句照抄，就 Codex 用量限额反复重置一事道歉…",
+            "source": "IT之家",
+            "date": "2026-12-31",
+            "url": "https://www.ithome.com/1/050/524.htm"
           },
           {
-            "title": "ChatGPT 使用额度即将再次重置：别浪费攒下的一次机会",
-            "summary": "来自 Notebookcheck CN 的最新报道（12月29日），监测到 Codex 额度重置相关动态，可展开查看原文。",
-            "source": "Notebookcheck CN",
-            "date": "2026-12-29",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HTTVEYVYzRkU3c3pvbFM2b0s2NHpPMFNtYUktV21JN20zbmhUVjdoWG4xc0lPN0hHendOQ0tSREdzVjVxWVI1ZC1YN1J3QUJTaGh5N2taSTlOTHBIekNLQXVyWnFXUQ?oc=5"
+            "title": "OpenAI Codex负责人Tibo：已安排明日再次重置用户额度",
+            "summary": "12月31日，OpenAI Codex 负责人 Tibo（Thibault Sottiaux）在X上以“道歉”口吻发文称…",
+            "source": "腾讯网",
+            "date": "2026-12-31",
+            "url": "https://news.qq.com/rain/a/20261231A09VT900"
           }
         ]
       },
@@ -63,18 +63,25 @@ window.__INITIAL_NEWS__ = {
         "hasReset": true,
         "status": "today",
         "statusLabel": "有新重置",
-        "headline": "AI Updates — December 28: Claude Opus 5.6 is out with double usage, citations to papers th",
-        "summary": "英文快讯（Buttondown · 12月30日）：监测到 Claude 额度重置动态，建议及时查看客户端或官网额度面板。",
-        "source": "Buttondown",
-        "date": "2026-12-30",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdFllc25ZSkVVNi1iMVkxcE9WMnN0N242VUxVRFFza01BbzNsZWNLSmdNOXU4aC1RVURXMk54b3BxQ2hmZ1NscFMtWWM5X2xpcEtJUDFBMFlyRE1zMkljR1lDMUtWMVlyakJPS1VPb0c0eWloV19FOWMtZC1qVFZDLVRVZUNXeUxpUFRoTE9FaFlMS3p4SGZFS2lIXzBIQ00tVXhQQm1PUkVvYTByclE?oc=5",
+        "headline": "2026 年最后一次？OpenAI Tibo 暗讽 Anthropic Claude 事件，还要再为大家重置一次",
+        "summary": "在 Claude 负责人因“间谍软件”风波发文致歉后，OpenAI 平台部门负责人 Thibault Sottiaux（Tibo）直接逐句照抄，就 Codex 用量限额反复重置一事道歉…",
+        "source": "IT之家",
+        "date": "2026-12-31",
+        "url": "https://www.ithome.com/1/050/524.htm",
         "items": [
           {
-            "title": "AI Updates — December 28: Claude Opus 5.6 is out with double usage, citations to papers th",
-            "summary": "英文快讯（Buttondown · 12月30日）：监测到 Claude 额度重置动态，建议及时查看客户端或官网额度面板。",
-            "source": "Buttondown",
+            "title": "2026 年最后一次？OpenAI Tibo 暗讽 Anthropic Claude 事件，还要再为大家重置一次",
+            "summary": "在 Claude 负责人因“间谍软件”风波发文致歉后，OpenAI 平台部门负责人 Thibault Sottiaux（Tibo）直接逐句照抄，就 Codex 用量限额反复重置一事道歉…",
+            "source": "IT之家",
+            "date": "2026-12-31",
+            "url": "https://www.ithome.com/1/050/524.htm"
+          },
+          {
+            "title": "Claude 陷“间谍软件”风波，OpenAI 顺势补刀并连送两天 AI 额度重置",
+            "summary": "来自 新浪财经 的最新报道（12月30日），监测到 Claude 额度重置相关动态，可展开查看原文。",
+            "source": "新浪财经",
             "date": "2026-12-30",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdFllc25ZSkVVNi1iMVkxcE9WMnN0N242VUxVRFFza01BbzNsZWNLSmdNOXU4aC1RVURXMk54b3BxQ2hmZ1NscFMtWWM5X2xpcEtJUDFBMFlyRE1zMkljR1lDMUtWMVlyakJPS1VPb0c0eWloV19FOWMtZC1qVFZDLVRVZUNXeUxpUFRoTE9FaFlMS3p4SGZFS2lIXzBIQ00tVXhQQm1PUkVvYTByclE?oc=5"
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41eHJHTW91aTh3VDR2UzN0aDM5QkxVR2kxZExLMHVhUzF5dWhISGpfWjM1RHY0UUtpUVhYdmllMHgtSWtQNmdJRFlfNWVaT2JkajZJNUNvcjFpZ2FfUXE3YVJiTHZRUzdfSWFSc2t1UENHdlNrNExVc3M5NWRhUk0?oc=5"
           }
         ]
       }
@@ -82,76 +89,76 @@ window.__INITIAL_NEWS__ = {
   },
   "items": [
     {
-      "id": "ai-595da38937",
+      "id": "ai-aabc55c450",
       "category": "ai",
-      "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
-      "summary": "鸡蛋大小，5毫米精度，30米测距不衰减",
+      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+      "summary": "来自 量子位 的最新中文资讯，点击展开查看原文详情。",
       "source": "量子位",
-      "date": "2026-12-30",
-      "url": "https://www.qbitai.com/2026/12/520243.html"
+      "date": "2026-12-31",
+      "url": "https://www.qbitai.com/2026/12/520277.html"
     },
     {
-      "id": "ai-0cedf3a1c4",
+      "id": "ai-6e7b51c17a",
       "category": "ai",
-      "title": "《纽约时报》曝 Grok 秘密蒸馏 Claude 模型超一年，马斯克怒斥“地球最垃圾报纸”",
-      "summary": "当地时间 30 日，《纽约时报》援引 5 名知情人士消息称，过去一年多来，SpaceX 的工程师和负责 AI 训练的数据标注人员 一直在对比 Grok 与 Anthropic 模型给…",
+      "title": "开发者注意：谷歌 Gemini 3.8 Flash、3.6 Flash API 明日起涨价 100%，输入输出全部恢复标",
+      "summary": "谷歌 Gemini API 部分 Flash 模型的付费价格将于 2027 年 1 月 1 日正式翻倍。",
       "source": "IT之家",
       "date": "2026-12-31",
-      "url": "https://www.ithome.com/1/050/073.htm"
+      "url": "https://www.ithome.com/1/050/618.htm"
     },
     {
-      "id": "ai-9f4b04916e",
+      "id": "ai-2b28747c87",
       "category": "ai",
-      "title": "边看、边听、边说，还能边干活，实时交互 AI 又有了新玩法｜实测面壁智能 MiniCPM-o 5.5",
-      "summary": "国产实时交互 AI 又进化了 。",
+      "title": "AI 时代最靠谱的离线备份，藏在 100 年前的老胶片里",
+      "summary": "逃离数字，买回「麻烦」 。",
       "source": "爱范儿",
-      "date": "2026-12-30",
-      "url": "https://www.ifanr.com/1705424?utm_source=rss&utm_medium=rss&utm_campaign"
+      "date": "2026-12-31",
+      "url": "https://www.ifanr.com/1706048?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "id": "ai-20b28f85b5",
+      "id": "ai-9ac509e6f0",
       "category": "ai",
-      "title": "【钛晨报】外卖补贴“十条”落地，平台不得强制商家骑手承担补贴成本；中国诚通、中国国新已累计增持约1300亿元；Space",
-      "summary": "豆包发言人：字节早已完成国产卡的大规模推理和训练；鸿茅药酒官网疑似被“黑”，出现悼念文章；工信部、市场监管总局组织开展推动汽车、动力电池企业优化账期管理专题督导调研；",
+      "title": "中国拟立AI法，大厂迎来新考验",
+      "summary": "中国拟立AI法，大厂迎来新考验",
       "source": "钛媒体",
       "date": "2026-12-31",
-      "url": "https://www.tmtpost.com/8258632.html"
+      "url": "https://www.tmtpost.com/8259269.html"
     },
     {
-      "id": "fin-2d784a04c5",
+      "id": "fin-9d220c5460",
       "category": "finance",
-      "title": "古巴局势牵动加勒比两大航道！全球近三成LNG出货来自墨西哥湾，欧亚买家恐多付运费",
-      "summary": "美国对古巴的军事行动，让佛罗里达海峡和尤卡坦海峡这两条加勒比海关键航道受到关注。",
+      "title": "千里科技牵手北汽旗下元启，拓展吉利之外的智能汽车业务",
+      "summary": "千里科技在吉利体系之外的业务拓展取得新进展。 2026年12月31日，千里科技宣布与北汽集团全资子公司北京元启物理智能科技有限公司（以下简称“北京元启”）签署战略合作协议。",
       "source": "华尔街见闻",
       "date": "2026-12-31",
-      "url": "https://wallstreetcn.com/articles/3789266"
+      "url": "https://wallstreetcn.com/articles/3789330"
     },
     {
-      "id": "fin-b2206433e4",
+      "id": "fin-6b952bae88",
       "category": "finance",
-      "title": "金饰克价一天降20元 这类产品销量大增",
-      "summary": "近期，国际金价持续回落，带动国内金饰零售价回调，多个品牌金饰价格一日之间每克下调20元，成为年内低点，也带动了岁末黄金消费。",
+      "title": "前11月中国国有企业利润总额同比增长1.4%",
+      "summary": "中国财政部2026年12月31日公布的数据显示，2026年1至11月，全国国有及国有控股企业(以下称国有企业)营业总收入同比下降3.3%，利润总额同比增长1.4%。",
       "source": "中新网财经",
       "date": "2026-12-31",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757638.shtml"
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758122.shtml"
     },
     {
-      "id": "fin-ceba62992c",
+      "id": "fin-657bcce49c",
       "category": "finance",
-      "title": "哥瑞利12月31日起招股，发售价每股66.13-77.63港元",
-      "summary": "来自 界面新闻 的最新中文资讯，点击展开查看原文详情。",
+      "title": "中指研究院 ：2026年千亿房企8家，百亿房企65家",
+      "summary": "中指研究院最新发布《2026年中国房企销售业绩解析》，2026年，100家房企销售总额为30754.4亿元，同比下降13.3%，降幅较上年收窄5.2个百分点。",
       "source": "界面新闻",
       "date": "2026-12-31",
-      "url": "https://www.jiemian.com/article/15507665.html"
+      "url": "https://www.jiemian.com/article/15512357.html"
     },
     {
-      "id": "fin-ec51cd3608",
+      "id": "fin-bb39daffa7",
       "category": "finance",
-      "title": "华尔街见闻早餐FM-Radio | 2026年12月31日",
-      "summary": "华见早安之声 市场概述 美联储12月会议纪要释放鹰派信号，几乎所有与会者认为仍需进一步加息，叠加AI安全事件与科技股估值压力， 美股三大指数连续下跌 ；",
+      "title": "Claude“偷窥”门升级！Anthropic遭用户集体诉讼",
+      "summary": "Anthropic因在Claude桌面端秘密部署设备指纹识别程序Umber Finch，面临用户集体诉讼。",
       "source": "华尔街见闻",
       "date": "2026-12-31",
-      "url": "https://wallstreetcn.com/articles/3789267"
+      "url": "https://wallstreetcn.com/articles/3789325"
     }
   ]
 };
