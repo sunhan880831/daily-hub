@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "mode": "rss-cn",
   "resetWatch": {
-    "checkedAt": "2027-01-01 20:11",
+    "checkedAt": "2027-01-02 07:59",
     "windowDays": 3,
     "tools": [
       {
@@ -12,25 +12,25 @@
         "hasReset": true,
         "status": "today",
         "statusLabel": "有新重置",
-        "headline": "2026 年最后一次？OpenAI Tibo 暗讽 Anthropic Claude 事件，还要再为大家重置一次",
-        "summary": "在 Claude 负责人因“间谍软件”风波发文致歉后，OpenAI 平台部门负责人 Thibault Sottiaux（Tibo）直接逐句照抄，就 Codex 用量限额反复重置一事道歉…",
-        "source": "IT之家",
-        "date": "2026-12-31",
-        "url": "https://www.ithome.com/1/050/524.htm",
+        "headline": "回旋镖来了，Codex 被曝偷传用户代码，Tibo 重置哥紧急回应：存了， 但没用",
+        "summary": "来自 虎嗅网 的最新报道（1月1日），监测到 Codex 额度重置相关动态，可展开查看原文。",
+        "source": "虎嗅网",
+        "date": "2027-01-01",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40amZlSTVlMUQyejJ4M0xxTlhGcWRmMGU4UE83TVVQUTVYbjU1Sm44Vjh1dEFyaVBQbHZkT0NuZXhvSkczTFBhWXFzdllmOU8tRzcwNg?oc=5",
         "items": [
           {
-            "title": "2026 年最后一次？OpenAI Tibo 暗讽 Anthropic Claude 事件，还要再为大家重置一次",
-            "summary": "在 Claude 负责人因“间谍软件”风波发文致歉后，OpenAI 平台部门负责人 Thibault Sottiaux（Tibo）直接逐句照抄，就 Codex 用量限额反复重置一事道歉…",
-            "source": "IT之家",
-            "date": "2026-12-31",
-            "url": "https://www.ithome.com/1/050/524.htm"
+            "title": "回旋镖来了，Codex 被曝偷传用户代码，Tibo 重置哥紧急回应：存了， 但没用",
+            "summary": "来自 虎嗅网 的最新报道（1月1日），监测到 Codex 额度重置相关动态，可展开查看原文。",
+            "source": "虎嗅网",
+            "date": "2027-01-01",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40amZlSTVlMUQyejJ4M0xxTlhGcWRmMGU4UE83TVVQUTVYbjU1Sm44Vjh1dEFyaVBQbHZkT0NuZXhvSkczTFBhWXFzdllmOU8tRzcwNg?oc=5"
           },
           {
-            "title": "OpenAI Codex负责人Tibo：已安排明日再次重置用户额度",
-            "summary": "12月31日，OpenAI Codex 负责人 Tibo（Thibault Sottiaux）在X上以“道歉”口吻发文称…",
-            "source": "腾讯网",
+            "title": "OpenAI Codex 负责人 Tibo：已安排明日再次重置用户额度",
+            "summary": "来自 CryptoRank 的最新报道（12月31日），监测到 Codex 额度重置相关动态，可展开查看原文。",
+            "source": "CryptoRank",
             "date": "2026-12-31",
-            "url": "https://news.qq.com/rain/a/20261231A09VT900"
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5TW5lNEh2QmZLRm1tUm1WSFBVM2h2N0t5RDlWMHY2Rl9sVV9iTEs0QVNibm82YXFZZW1wcGNaSXdEcDFSUjdoQjRzcnlPODZqdG1FUWVUblhFMy1J?oc=5"
           }
         ]
       },
@@ -38,23 +38,38 @@
         "id": "antigravity",
         "name": "反重力",
         "alias": "Antigravity",
-        "hasReset": false,
-        "status": "none",
-        "statusLabel": "暂无重置",
-        "headline": "",
-        "summary": "近 3 日未监测到官方额度重置新闻。",
-        "source": "",
-        "date": "",
-        "url": "",
-        "items": []
+        "hasReset": true,
+        "status": "today",
+        "statusLabel": "有新重置",
+        "headline": "Antigravity 刚重置了额度",
+        "summary": "来自 新浪网 的最新报道（1月2日），监测到 反重力（Antigravity） 额度重置相关动态，可展开查看原文。",
+        "source": "新浪网",
+        "date": "2027-01-02",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xZ1loLTh2XzAxYzJTTm1oWlJETzFYY1VSMURab0FGdTNxam9CWkdEYmxKRHVlS3QzRWZwWk16ZU9JckhrSUlqZW04ZDVZSVNqVGU4RzNKRHk0bU1TczRJU2NOUQ?oc=5",
+        "items": [
+          {
+            "title": "Antigravity 刚重置了额度",
+            "summary": "来自 新浪网 的最新报道（1月2日），监测到 反重力（Antigravity） 额度重置相关动态，可展开查看原文。",
+            "source": "新浪网",
+            "date": "2027-01-02",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xZ1loLTh2XzAxYzJTTm1oWlJETzFYY1VSMURab0FGdTNxam9CWkdEYmxKRHVlS3QzRWZwWk16ZU9JckhrSUlqZW04ZDVZSVNqVGU4RzNKRHk0bU1TczRJU2NOUQ?oc=5"
+          },
+          {
+            "title": "Google Antigravity kicks off 2027 with Gemini quota reset",
+            "summary": "英文快讯（9to5Google · 1月1日）：监测到 反重力（Antigravity） 额度重置动态，建议及时查看客户端或官网额度面板。",
+            "source": "9to5Google",
+            "date": "2027-01-01",
+            "url": "https://9to5google.com/2027/01/01/google-antigravity-2027-quota-reset/"
+          }
+        ]
       },
       {
         "id": "claude",
         "name": "Claude",
         "alias": "Anthropic",
         "hasReset": true,
-        "status": "today",
-        "statusLabel": "有新重置",
+        "status": "recent",
+        "statusLabel": "近3日有重置",
         "headline": "2026 年最后一次？OpenAI Tibo 暗讽Anthropic Claude 事件，还要再为大家重置一次- 产业链",
         "summary": "来自 光通信Pro 的最新报道（12月31日），监测到 Claude 额度重置相关动态，可展开查看原文。",
         "source": "光通信Pro",
@@ -90,13 +105,13 @@
       "url": "https://www.qbitai.com/2026/12/520408.html"
     },
     {
-      "id": "ai-f2bb00acc0",
+      "id": "ai-621c4d15b9",
       "category": "ai",
-      "title": "新年第一天扫地机器人“罢工”，科沃斯回应称正在处理",
-      "summary": "今天（1 月 1 日），有多位网友在社交平台发文称，科沃斯扫地机器人长时间离线，无法正常工作。",
+      "title": "纽约州 AI 安全新法生效：重大安全事件 72 小时内必须上报州政府",
+      "summary": "据路透社报道，当地时间 1 月 1 日，美国纽约州州长凯茜 · 霍楚尔宣布，在纽约州开展业务的前沿 AI 开发商一旦发生重大安全事件， 必须在 72 小时内上报州政府主管部门 。",
       "source": "IT之家",
-      "date": "2027-01-01",
-      "url": "https://www.ithome.com/1/050/811.htm"
+      "date": "2027-01-02",
+      "url": "https://www.ithome.com/1/050/853.htm"
     },
     {
       "id": "ai-b4c90d8760",
@@ -117,40 +132,40 @@
       "url": "https://www.tmtpost.com/8259994.html"
     },
     {
-      "id": "fin-f1ae57308c",
+      "id": "fin-d5ae47b39f",
       "category": "finance",
-      "title": "美国加征关税，但高库存或抑制进口，上半年伦铜承压",
-      "summary": "白宫宣布对精炼铜实施阶梯式关税，但高盛分析师认为美国前期累积了高库存缓冲垫，短期内未必能催生实质性的进口抢货潮，上半年伦铜价格因此面临承压格局。",
+      "title": "华尔街见闻早餐FM-Radio | 2027年1月2日",
+      "summary": "华见早安之声 市场概述 元旦假期，全球主要市场休市。1月1日，美股、美债市场休市，纽交所和纳斯达克将于1月4日恢复常规交易；",
       "source": "华尔街见闻",
-      "date": "2027-01-01",
-      "url": "https://wallstreetcn.com/articles/3789357"
+      "date": "2027-01-02",
+      "url": "https://wallstreetcn.com/articles/3789378"
     },
     {
-      "id": "fin-50acf65c41",
+      "id": "fin-869f845a65",
       "category": "finance",
-      "title": "平台：大批外国游客将中国选为新年旅行首站",
-      "summary": "中国在线旅游平台去哪儿1月1日公布的数据显示，当天，中国各大景区迎来客流高峰；多座举办热门演唱会的城市迎来酒店预订热潮；随着入境政策更加便利，大批外国游客将中国选为新年旅行第一站。",
+      "title": "“沉浸式访古”“考据式旅游”成为出游新选项 为何年轻人热衷与古人“对话”？",
+      "summary": "前不久，在浙江湖州的赵孟頫墓前，访古爱好者孙骏从包里拿出一枚自己根据《我侬词》设计的书法书签，拍照定格下一场跨越时空的相逢。",
       "source": "中新网财经",
-      "date": "2027-01-01",
-      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758683.shtml"
+      "date": "2027-01-02",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758799.shtml"
     },
     {
-      "id": "fin-b5f2a51be2",
+      "id": "fin-37ed69bcdd",
       "category": "finance",
-      "title": "伊朗称两艘超级油轮在霍尔木兹海峡附近发生爆炸",
-      "summary": "当地时间2027年1月1日，伊朗伊斯兰革命卫队海军表示，有两艘超级油轮在触雷后发生剧烈爆炸，并引发火灾，一艘位于霍尔木兹海峡以东海域，另一艘位于盖奈姆岛以北海域。",
+      "title": "以军称以色列与美国对伊朗发动联合军事行动",
+      "summary": "​​​​​​​1月2日，以色列国防军发表声明说，以色列与美国正对伊朗开展代号“真正同盟”的联合军事行动。（CCTV国际时讯）",
       "source": "界面新闻",
-      "date": "2027-01-01",
-      "url": "https://www.jiemian.com/article/15513736.html"
+      "date": "2027-01-02",
+      "url": "https://www.jiemian.com/article/15514023.html"
     },
     {
-      "id": "fin-e5dc445a88",
+      "id": "fin-6378e5d38e",
       "category": "finance",
-      "title": "从“开门红”到“关门黑”！AI交易退潮，对冲基金或迎2022年以来最差年份",
-      "summary": "随着近年来主导金融市场的AI交易开始瓦解，对冲基金正走向2022年科技股重挫以来表现最差的一年，行业收益对AI板块的高度依赖随之暴露。",
+      "title": "科技巨头将与美国会对峙最明确信号！候任众议长呼吁暂停先进AI模型开发",
+      "summary": "2027年开年，即将接掌国会的美国民主党人就放出收紧人工智能（AI）领域监管的风声。",
       "source": "华尔街见闻",
-      "date": "2027-01-01",
-      "url": "https://wallstreetcn.com/articles/3789372"
+      "date": "2027-01-02",
+      "url": "https://wallstreetcn.com/articles/3789381"
     }
   ]
 }
