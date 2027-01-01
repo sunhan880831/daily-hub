@@ -2,7 +2,7 @@
   "updatedAt": "2027-01-01",
   "mode": "rss-cn",
   "resetWatch": {
-    "checkedAt": "2027-01-01 07:58",
+    "checkedAt": "2027-01-01 20:11",
     "windowDays": 3,
     "tools": [
       {
@@ -12,25 +12,25 @@
         "hasReset": true,
         "status": "today",
         "statusLabel": "有新重置",
-        "headline": "OpenAI Codex负责人Tibo：已安排明日再次重置用户额度",
-        "summary": "12月31日，OpenAI Codex 负责人 Tibo（Thibault Sottiaux）在X上以“道歉”口吻发文称…",
-        "source": "腾讯网",
+        "headline": "2026 年最后一次？OpenAI Tibo 暗讽 Anthropic Claude 事件，还要再为大家重置一次",
+        "summary": "在 Claude 负责人因“间谍软件”风波发文致歉后，OpenAI 平台部门负责人 Thibault Sottiaux（Tibo）直接逐句照抄，就 Codex 用量限额反复重置一事道歉…",
+        "source": "IT之家",
         "date": "2026-12-31",
-        "url": "https://news.qq.com/rain/a/20261231A09VT900",
+        "url": "https://www.ithome.com/1/050/524.htm",
         "items": [
+          {
+            "title": "2026 年最后一次？OpenAI Tibo 暗讽 Anthropic Claude 事件，还要再为大家重置一次",
+            "summary": "在 Claude 负责人因“间谍软件”风波发文致歉后，OpenAI 平台部门负责人 Thibault Sottiaux（Tibo）直接逐句照抄，就 Codex 用量限额反复重置一事道歉…",
+            "source": "IT之家",
+            "date": "2026-12-31",
+            "url": "https://www.ithome.com/1/050/524.htm"
+          },
           {
             "title": "OpenAI Codex负责人Tibo：已安排明日再次重置用户额度",
             "summary": "12月31日，OpenAI Codex 负责人 Tibo（Thibault Sottiaux）在X上以“道歉”口吻发文称…",
             "source": "腾讯网",
             "date": "2026-12-31",
             "url": "https://news.qq.com/rain/a/20261231A09VT900"
-          },
-          {
-            "title": "2026 年最后一次？OpenAI Tibo 暗讽Anthropic Claude 事件，还要再为大家重置一次- 产业链",
-            "summary": "来自 光通信Pro 的最新报道（12月31日），监测到 Codex 额度重置相关动态，可展开查看原文。",
-            "source": "光通信Pro",
-            "date": "2026-12-31",
-            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40T0piempod2c3XzNVZzVPWUw2X052djFMMVhLdXNxU0stYzNERWJOTmw1M3FqQW1Bd3U4MG5HbDRBRm9hbUJ6a0Fmd21tY1RMQmRjTTFpbw?oc=5"
           }
         ]
       },
@@ -38,23 +38,15 @@
         "id": "antigravity",
         "name": "反重力",
         "alias": "Antigravity",
-        "hasReset": true,
-        "status": "recent",
-        "statusLabel": "近3日有重置",
-        "headline": "Antigravity Quota Reset: 3 Confirmed, 4th Unverified",
-        "summary": "英文快讯（explainx.ai · 12月29日）：监测到 反重力（Antigravity） 额度重置动态，建议及时查看客户端或官网额度面板。",
-        "source": "explainx.ai",
-        "date": "2026-12-29",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUmxPcEhsX0l2RmR1OUhvdFdWaFQ1aTlUS0pwUXN5a0o1cVUtNjU5c0pJV3RxTU5OUGIteDZ4VEI4WkxfUlJsZjdIWFhORUZ1Mk5BUzAwSEJJM1B0MnRUUEZvU0pHZkN5bVJMQTFhdVBsRUp2SzN4M21kTTZPR0xCNW5fN2RiOXBBWVNFakMtdjhNWFFiSTY4RnZFWmJzZw?oc=5",
-        "items": [
-          {
-            "title": "Antigravity Quota Reset: 3 Confirmed, 4th Unverified",
-            "summary": "英文快讯（explainx.ai · 12月29日）：监测到 反重力（Antigravity） 额度重置动态，建议及时查看客户端或官网额度面板。",
-            "source": "explainx.ai",
-            "date": "2026-12-29",
-            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUmxPcEhsX0l2RmR1OUhvdFdWaFQ1aTlUS0pwUXN5a0o1cVUtNjU5c0pJV3RxTU5OUGIteDZ4VEI4WkxfUlJsZjdIWFhORUZ1Mk5BUzAwSEJJM1B0MnRUUEZvU0pHZkN5bVJMQTFhdVBsRUp2SzN4M21kTTZPR0xCNW5fN2RiOXBBWVNFakMtdjhNWFFiSTY4RnZFWmJzZw?oc=5"
-          }
-        ]
+        "hasReset": false,
+        "status": "none",
+        "statusLabel": "暂无重置",
+        "headline": "",
+        "summary": "近 3 日未监测到官方额度重置新闻。",
+        "source": "",
+        "date": "",
+        "url": "",
+        "items": []
       },
       {
         "id": "claude",
@@ -89,76 +81,76 @@
   },
   "items": [
     {
-      "id": "ai-aabc55c450",
+      "id": "ai-379e9fdea1",
       "category": "ai",
-      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
-      "summary": "来自 量子位 的最新中文资讯，点击展开查看原文详情。",
+      "title": "这年头具身大模型的就业面，属实有点广了啊…",
+      "summary": "模型能力用于新的行业作业任务",
       "source": "量子位",
       "date": "2026-12-31",
-      "url": "https://www.qbitai.com/2026/12/520277.html"
+      "url": "https://www.qbitai.com/2026/12/520408.html"
     },
     {
-      "id": "ai-2d1f97d42a",
+      "id": "ai-f2bb00acc0",
       "category": "ai",
-      "title": "法国国家安全证件局官网遭黑客入侵，护照、驾照办理等服务全面暂停",
-      "summary": "据彭博社报道，当地时间 2026 年 12 月 31 日，负责管理护照、驾驶证等证件办理系统的法国国家安全证件局（France Titres – ANTS）官网遭到黑客入侵…",
+      "title": "新年第一天扫地机器人“罢工”，科沃斯回应称正在处理",
+      "summary": "今天（1 月 1 日），有多位网友在社交平台发文称，科沃斯扫地机器人长时间离线，无法正常工作。",
       "source": "IT之家",
       "date": "2027-01-01",
-      "url": "https://www.ithome.com/1/050/677.htm"
+      "url": "https://www.ithome.com/1/050/811.htm"
     },
     {
-      "id": "ai-2b28747c87",
+      "id": "ai-b4c90d8760",
       "category": "ai",
-      "title": "AI 时代最靠谱的离线备份，藏在 100 年前的老胶片里",
-      "summary": "逃离数字，买回「麻烦」 。",
+      "title": "早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝",
+      "summary": "飞书 CEO 谢欣将转岗，继续兼任飞书首席顾问 · 腾讯新年全员信：每一个成熟业务都应该成为新的创业阵地 · 英伟达公布 CES 2027 日程，将与 SpaceX 探讨在轨计算 。",
       "source": "爱范儿",
-      "date": "2026-12-31",
-      "url": "https://www.ifanr.com/1706048?utm_source=rss&utm_medium=rss&utm_campaign"
+      "date": "2027-01-01",
+      "url": "https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign"
     },
     {
-      "id": "ai-b7d6285663",
+      "id": "ai-658f48dd95",
       "category": "ai",
-      "title": "赵何娟：关于2027年的十二个重要判断｜钛媒体新年献词",
-      "summary": "2027年，人类正在同时进入一个智慧越来越便宜、资本却越来越昂贵的时代。当人工智能开始大规模参与财富的创造，谁将最终拥有这些财富？这里是关于2027的12个重要判断。",
+      "title": "12 Big Calls for 2027: The Great Repricing -- A New Year’s L",
+      "summary": "The world begins to reprice everything. Humanity is entering an era in which intelligence i…",
       "source": "钛媒体",
       "date": "2027-01-01",
-      "url": "https://www.tmtpost.com/8259736.html"
+      "url": "https://www.tmtpost.com/8259994.html"
     },
     {
-      "id": "fin-8fd26f6a69",
+      "id": "fin-f1ae57308c",
       "category": "finance",
-      "title": "美股四连跌收官2026、标普全年仍涨6%，油价与美铜暴涨，通胀预期重挫美债，美元全年涨超9%",
-      "summary": "美国总统特朗普宣布对进口精炼铜加征阶梯关税，叠加媒体曝光其正考虑恢复对伊朗大规模军事打击，2026年最后一个交易日通胀预期再度升温。",
+      "title": "美国加征关税，但高库存或抑制进口，上半年伦铜承压",
+      "summary": "白宫宣布对精炼铜实施阶梯式关税，但高盛分析师认为美国前期累积了高库存缓冲垫，短期内未必能催生实质性的进口抢货潮，上半年伦铜价格因此面临承压格局。",
       "source": "华尔街见闻",
       "date": "2027-01-01",
-      "url": "https://wallstreetcn.com/articles/3789302"
+      "url": "https://wallstreetcn.com/articles/3789357"
     },
     {
-      "id": "fin-7784144398",
+      "id": "fin-50acf65c41",
       "category": "finance",
-      "title": "国产商用飞机C909和C919载客超5000万人次",
-      "summary": "2026年，我国国产商用飞机迎来多个重要里程碑。大飞机C919累计承运旅客突破千万人次，首次执飞国际商业航线。支线客机C909迎来商业运营十周年，已成为我国支线航空运输市场的主力机型。",
+      "title": "平台：大批外国游客将中国选为新年旅行首站",
+      "summary": "中国在线旅游平台去哪儿1月1日公布的数据显示，当天，中国各大景区迎来客流高峰；多座举办热门演唱会的城市迎来酒店预订热潮；随着入境政策更加便利，大批外国游客将中国选为新年旅行第一站。",
       "source": "中新网财经",
-      "date": "2026-12-31",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758273.shtml"
+      "date": "2027-01-01",
+      "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758683.shtml"
     },
     {
-      "id": "fin-9fb2e738fd",
+      "id": "fin-b5f2a51be2",
       "category": "finance",
-      "title": "西昭高速通车，大凉山腹地再添川滇大通道",
-      "summary": "2027年1月1日0时，西昭高速通车，大凉山腹地新增一条连接川滇两省的交通大动脉。",
+      "title": "伊朗称两艘超级油轮在霍尔木兹海峡附近发生爆炸",
+      "summary": "当地时间2027年1月1日，伊朗伊斯兰革命卫队海军表示，有两艘超级油轮在触雷后发生剧烈爆炸，并引发火灾，一艘位于霍尔木兹海峡以东海域，另一艘位于盖奈姆岛以北海域。",
       "source": "界面新闻",
       "date": "2027-01-01",
-      "url": "https://www.jiemian.com/article/15512881.html"
+      "url": "https://www.jiemian.com/article/15513736.html"
     },
     {
-      "id": "fin-a4cb185367",
+      "id": "fin-e5dc445a88",
       "category": "finance",
-      "title": "长江证券：黄金牛市尚未终结，2027年一季度或筑底，布局不必等美联储降息",
-      "summary": "经历了从历史高点回撤逾三成的剧烈调整后，黄金牛市结束了吗？长江证券认为，黄金新周期正在进入下半场，而下一轮行情的启动，可能早于美联储首次降息。",
+      "title": "从“开门红”到“关门黑”！AI交易退潮，对冲基金或迎2022年以来最差年份",
+      "summary": "随着近年来主导金融市场的AI交易开始瓦解，对冲基金正走向2022年科技股重挫以来表现最差的一年，行业收益对AI板块的高度依赖随之暴露。",
       "source": "华尔街见闻",
       "date": "2027-01-01",
-      "url": "https://wallstreetcn.com/articles/3789355"
+      "url": "https://wallstreetcn.com/articles/3789372"
     }
   ]
 }
